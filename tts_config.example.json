@@ -1,0 +1,19 @@
+{
+  "provider": "elevenlabs",
+  "api_key": "YOUR_API_KEY_HERE",
+  "voice_id": "YOUR_VOICE_ID_HERE",
+  "voice_name": "Bella",
+  "model": "eleven_multilingual_v2",
+  "output_format": "mp3_44100_128",
+  "speed": 1,
+  "response_format": "wav",
+  "volume_boost": 0.8,
+  "voice_settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.75,
+    "style": 0.5
+  },
+  "music": "./assets/UR_slowstuff.mp3",
+  "music_volume": 0.05,
+  "output": "output.mp4"
+}

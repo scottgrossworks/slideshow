@@ -1,0 +1,11 @@
+{
+  "voice_name": "onyx",
+  "voice": "onyx",
+  "speed": 0.85,
+  "instructions": "Speak confidently and casually. Emphasize 'The Leedz' every time. Vendor-at-a-bar energy, not corporate.",
+  "lines": [
+    "You got a lead you can't take. Hit share on The Leedz.",
+    "Other vendors in your trade see it right away.",
+    "I made ten bucks off a gig I didn't even work."
+  ]
+}

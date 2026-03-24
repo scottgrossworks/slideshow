@@ -1,0 +1,37 @@
+[
+  {
+    "index": 0,
+    "text": "Your bills don't stop just because your bookings dried up. You need a gig.",
+    "asset": "./assets/find_0.jpg"
+  },
+  {
+    "index": 1,
+    "text": "Email grow at the leads.com.",
+    "asset": "./assets/find_1.jpg"
+  },
+  {
+    "index": 2,
+    "text": "Click the green button for your Dashboard.",
+    "asset": "./assets/find_2.jpg"
+  },
+  {
+    "index": 3,
+    "text": "Then search for bookings in your area matching over thirty trades.",
+    "asset": "./assets/find_3.jpg"
+  },
+  {
+    "index": 4,
+    "text": "After your first search, just email find at theleedz.com.",
+    "asset": "./assets/find_4.jpg"
+  },
+  {
+    "index": 5,
+    "text": "The Leedz will send you any bookings matching your settings.",
+    "asset": "./assets/find_5.jpg"
+  },
+  {
+    "index": 6,
+    "text": "Find your next gig, in the Leedz.",
+    "asset": "./assets/find_6.jpg"
+  }
+]

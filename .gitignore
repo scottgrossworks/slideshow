@@ -1,0 +1,27 @@
+# API keys and secrets
+tts_config.json
+X_API_INFO.txt
+
+# Generated video output
+VIDS/
+*.mp4
+
+# Generated audio
+audio_*.wav
+audio_*.mp3
+
+# Music assets (copyright)
+assets/*.mp3
+
+# Windows artifacts
+nul
+Thumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Large media
+*.psd
